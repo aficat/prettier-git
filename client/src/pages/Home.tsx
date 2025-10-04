@@ -154,7 +154,17 @@ export default function Home() {
 
           <div className="lg:col-span-2">
             <div className="sticky top-24 space-y-4">
-              <PreviewPanel markdownContent={readmeContent} />
+              <PreviewPanel
+                username={username}
+                name={name}
+                bio={bio}
+                currentProject={currentProject}
+                funFact={funFact}
+                techStack={techStack}
+                theme={theme}
+                projects={projects}
+                socialLinks={socialLinks}
+              />
               
               <div className="flex gap-3">
                 <CopyButton content={readmeContent} />
